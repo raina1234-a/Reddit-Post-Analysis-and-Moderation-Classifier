@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,50:7C3AED,100:C4B5FD&height=200&section=header&text=Reddit%20Post%20Analysis&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=NLP%20%7C%20Machine%20Learning%20%7C%20LLM%20Moderation&descAlignY=60&descSize=15" alt="Purple gradient Reddit analysis banner" width="100%" />
+
+  <img src="https://img.shields.io/badge/NLP-TF--IDF-7C3AED?style=for-the-badge" alt="NLP with TF-IDF" />
+  <img src="https://img.shields.io/badge/ML-XGBoost-8B5CF6?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/LLM-Groq-6D28D9?style=for-the-badge" alt="Groq LLM" />
+</div>
+
 # Reddit Post Analysis and Moderation Classifier
 
 An AI-powered Reddit post analysis and moderation project combining traditional Machine Learning, Natural Language Processing (NLP), and Large Language Models (LLMs) to analyze post content, identify potentially NSFW material, and estimate moderation-removal risk.
